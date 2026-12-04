@@ -1,4 +1,4 @@
-# Capture the Flag (CTF)
+# Capture the Flag (CTF) -  
 
 ## Overview
 
@@ -144,6 +144,10 @@ These exercises strengthen my ability to approach security challenges from both 
 - Malware analysis
 - Adversary emulation
 - Automated security testing
+
+# Score Report
+
+#### https://s3.us-east-1.amazonaws.com/user-data.production.cyberskyline.com/reports/6a8df16e0c4a4b0cce4c8380/VA1FACHU4WCG.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUDF4ZW3OYCTQP3HR%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T220758Z&X-Amz-Expires=600&X-Amz-Signature=159e2ac0932715f9ce6686cae96865052d78f1e0b23788b18c13a4f1d3f9833d&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject
 
 ## Conclusion
 
